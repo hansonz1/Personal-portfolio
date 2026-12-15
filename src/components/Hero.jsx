@@ -27,7 +27,7 @@ function Hero() {
           />
           <div className="min-w-0">
             <p className="mb-1 font-medium text-[#454a41]">Boston University</p>
-            <p>B.S. in Business Administration · General Finance</p>
+            <p>B.S. in Business Administration · Finance</p>
             <p>Minor in Business Analytics · <time dateTime="2026-05">May 2026</time></p>
           </div>
         </div>
